@@ -1,0 +1,17 @@
+Model,Topics,Alpha,Init,beta_loss,l1_ratio,max_iter,random_state,shuffle,solver,tol,Iterations,Reconstruction_Error,Training_Time_Seconds,Convergence_Warning
+NMF_01,4,0.01,nndsvda,frobenius,0.5,200,0,False,mu,0.0001,40,148.1204712269637,2.6026112999999995,False
+NMF_02,4,0.01,nndsvdar,frobenius,0.5,200,0,False,mu,0.0001,40,148.13448083223818,2.3447928000000005,False
+NMF_03,4,0.1,nndsvda,frobenius,0.5,200,0,False,mu,0.0001,40,148.1505301473091,2.429492800000002,False
+NMF_04,4,0.1,nndsvdar,frobenius,0.5,200,0,False,mu,0.0001,50,148.15724517127776,3.6449724000000003,False
+NMF_05,6,0.01,nndsvda,frobenius,0.5,200,0,False,mu,0.0001,40,147.53933208345484,3.4128462000000006,False
+NMF_06,6,0.01,nndsvdar,frobenius,0.5,200,0,False,mu,0.0001,60,147.54251583749164,4.334452600000006,False
+NMF_07,6,0.1,nndsvda,frobenius,0.5,200,0,False,mu,0.0001,50,147.58051552202974,3.722816999999999,False
+NMF_08,6,0.1,nndsvdar,frobenius,0.5,200,0,False,mu,0.0001,60,147.5931654345938,5.000810899999998,False
+NMF_09,8,0.01,nndsvda,frobenius,0.5,200,0,False,mu,0.0001,50,147.03173438283306,4.074475100000001,False
+NMF_10,8,0.01,nndsvdar,frobenius,0.5,200,0,False,mu,0.0001,60,147.04381071794222,4.671646099999997,False
+NMF_11,8,0.1,nndsvda,frobenius,0.5,200,0,False,mu,0.0001,50,147.09581848775792,4.422027200000002,False
+NMF_12,8,0.1,nndsvdar,frobenius,0.5,200,0,False,mu,0.0001,60,147.11184439160635,5.259368699999996,False
+NMF_13,10,0.01,nndsvda,frobenius,0.5,200,0,False,mu,0.0001,50,146.59123889689312,5.067102399999996,False
+NMF_14,10,0.01,nndsvdar,frobenius,0.5,200,0,False,mu,0.0001,60,146.60413183773633,6.190762400000011,False
+NMF_15,10,0.1,nndsvda,frobenius,0.5,200,0,False,mu,0.0001,50,146.67402605016318,5.3654849999999925,False
+NMF_16,10,0.1,nndsvdar,frobenius,0.5,200,0,False,mu,0.0001,60,146.69047268151786,5.8201389000000034,False
